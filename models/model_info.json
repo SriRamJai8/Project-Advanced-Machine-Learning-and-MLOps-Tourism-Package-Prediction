@@ -1,0 +1,15 @@
+{
+    "Model": "Random Forest",
+    "Best Parameters": {
+        "max_depth": 20,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "n_estimators": 200
+    },
+    "Cross Validation Accuracy": 0.9188,
+    "Test Accuracy": 0.9201,
+    "Precision": 0.9189,
+    "Recall": 0.6415,
+    "F1 Score": 0.7556,
+    "ROC AUC": 0.9756
+}
